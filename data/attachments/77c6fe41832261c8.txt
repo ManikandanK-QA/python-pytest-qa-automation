@@ -1,0 +1,1 @@
+2026-12-15T21:31:54+0000 WARNING  [qa.api] POST /booking -> 500 (87.8ms)
